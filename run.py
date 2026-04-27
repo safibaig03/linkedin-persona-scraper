@@ -39,7 +39,8 @@ import db
 import phantom_client
 import summarizer
 from normalizer import normalize_activity, NormalizationError
-
+from dotenv import load_dotenv
+load_dotenv()
 
 # ── Subcommands ───────────────────────────────────────────────────────────────
 

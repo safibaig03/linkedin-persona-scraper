@@ -1,3 +1,4 @@
 psycopg2-binary
 requests
-llm-gateway @ file:///Users/treyharnden/Projects/llm-gateway
+google-generativeai
+
