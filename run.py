@@ -27,6 +27,8 @@ contacts.json format (produced by the ClaudeCode Apollo skill):
       ...
     ]
 """
+from dotenv import load_dotenv
+load_dotenv()
 
 from __future__ import annotations
 
@@ -39,8 +41,6 @@ import db
 import phantom_client
 import summarizer
 from normalizer import normalize_activity, NormalizationError
-from dotenv import load_dotenv
-load_dotenv()
 
 # ── Subcommands ───────────────────────────────────────────────────────────────
 

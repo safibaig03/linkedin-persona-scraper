@@ -123,7 +123,7 @@ def get_activity(conn, person_id: int, days: int = 90) -> list[dict]:
         """
         SELECT * FROM activity
         WHERE person_id = %s
-          AND post_date >= NOW() - INTERVAL '%s days'
+          AND post_date >= NOW() - (%s * INTERVAL '1 day')
         ORDER BY post_date DESC
         """,
         (person_id, days),

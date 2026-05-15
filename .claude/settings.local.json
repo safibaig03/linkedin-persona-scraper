@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__apollo__fetch_apollo_contacts",
+      "mcp__contact-scraper__fetch_pdl_free",
+      "mcp__contact-scraper__fetch_apollo_free",
+      "mcp__linkedin-local__search_people",
+      "mcp__linkedin-local__get_person_profile",
+      "mcp__contact-scraper__save_contacts_to_json",
+      "WebFetch(domain:www.linkedin.com)",
+      "mcp__linkedin-local__get_company_profile",
+      "mcp__contact-scraper__scrape_linkedin_activity"
+    ]
+  }
+}
